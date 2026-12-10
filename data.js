@@ -52,7 +52,9 @@ const PUBS = [];
 const CONFS = [];
 
 /* Projects. o: 진행 중이면 true */
-const PROJECTS = [];
+const PROJECTS = [
+  {o: true, d: '2024.09 – 2027.12', t: {ko: '이차전지 양극재 소재 품질 연계 자율제어 시스템 및 공정 분석 장비 개발', en: 'Autonomous Control System and Process Analysis Equipment Linked to Cathode Material Quality for Secondary Batteries'}, s: {ko: '산업통상자원부', en: 'Ministry of Trade, Industry and Energy (MOTIE)'}}
+];
 
 const ACTIVITIES = [
   {d: '2026.08', t: {ko: '제16회 PHM 리더 양성을 위한 전문기술 강좌 수강 (2026.08.18 – 08.20)', en: '16th Professional Technical Course for Training PHM Leaders (Aug. 18 – 20, 2026)'}},
