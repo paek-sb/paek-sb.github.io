@@ -42,7 +42,7 @@ const RESEARCH = [
 
 const EXPERIENCE = [
   {d: '2026.07 – Present', t: {en: 'Undergraduate Researcher', ko: '학부 연구생'}, s: {en: 'Data Intelligent PHM Lab., Ajou University', ko: '아주대학교 Data Intelligent PHM 연구실'}},
-  {d: '2021.03 – 2027.08', t: {en: 'B.S. in Industrial Engineering (Minor in Mechanical Engineering)', ko: '산업공학 학사 (기계공학 부전공)'}, s: {en: 'Department of Industrial Engineering, Ajou University', ko: '아주대학교 산업공학과'}}
+  {d: '2021.03 – 2027.08', t: {en: 'B.S. in Industrial Engineering (Expected), Minor in Mechanical Engineering', ko: '산업공학 학사 (졸업 예정), 기계공학 부전공'}, s: {en: 'Department of Industrial Engineering, Ajou University', ko: '아주대학교 산업공학과'}}
 ];
 
 /* Publications. status: 'published' | 'review'. m: [색인, IF, 상위%] */
@@ -56,7 +56,7 @@ const PROJECTS = [];
 
 const ACTIVITIES = [
   {d: '2026.08', t: {ko: '제16회 PHM 리더 양성을 위한 전문기술 강좌 수강 (2026.08.18 – 08.20)', en: '16th Professional Technical Course for Training PHM Leaders (Aug. 18 – 20, 2026)'}},
-  {d: '2026', t: {ko: 'PHM North America 2026 Conference Data Challenge 참가', en: 'Participant, PHM North America 2026 Conference Data Challenge'}}
+  {d: '2026', t: 'PHM North America 2026 Conference Data Challenge'}
 ];
 
 /* Honors. img는 images/awards/ 아래 파일 */
