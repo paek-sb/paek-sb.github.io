@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SeonBeom Paek</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta name="description" content="SeonBeom Paek, undergraduate researcher at the Data Intelligent PHM Lab, Ajou University. Agentic PHM for rotating machinery, compound fault diagnosis of planetary gearboxes, and lifetime prediction of aerospace components.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+:root{--bg:#fbfbfa;--card:#ffffff;--ink:#111316;--ink2:#3d434b;--mut:#6b727c;--faint:#8d949d;--line:#e8e9eb;--hover:#f3f4f5;--accent:#05223e;
+--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:40px}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.7 var(--sans);letter-spacing:-.006em;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#fff}
+
+.shell{display:grid;grid-template-columns:340px minmax(0,1fr);max-width:1240px;margin:0 auto;padding:0 40px}
+
+aside{position:sticky;top:0;height:100vh;padding:72px 48px 40px 0;display:flex;flex-direction:column}
+.id .name{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.id .kname{color:var(--mut);font-weight:500;margin-left:8px;font-size:16px;letter-spacing:0}
+.id .role{margin-top:10px;color:var(--ink2);font-size:15px;line-height:1.6}
+.id .role b{font-weight:600;color:var(--ink)}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:13.5px;color:var(--ink2);padding:5px 11px 5px 9px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.status i{width:7px;height:7px;border-radius:50%;background:#22a565;box-shadow:0 0 0 3px #22a56522;flex:none}
+.lang{display:inline-flex;margin-top:14px;border:1px solid var(--line);border-radius:99px;background:var(--card);padding:2px}
+.lang button{font:inherit;font-size:12.5px;font-weight:600;color:var(--mut);background:none;border:0;border-radius:99px;padding:3px 11px;cursor:pointer;transition:all .15s}
+.lang button.on{background:var(--ink);color:#fff}
+.toc{margin-top:40px;list-style:none;border-left:1px solid var(--line)}
+.toc a{display:flex;justify-content:space-between;padding:6px 0 6px 18px;margin-left:-1px;border-left:1px solid transparent;color:var(--ink2);font-size:15px;transition:color .2s,border-color .2s}
+.toc a span{font-size:14px;color:var(--ink2)}
+.toc a:hover{color:var(--ink)}
+.toc a.on{color:var(--ink);font-weight:600;border-left-color:var(--ink)}
+.contact{margin-top:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink2)}
+.contact a{display:inline-flex;align-items:center;gap:8px;width:max-content;border-bottom:1px solid transparent;transition:border-color .2s}
+.contact a:hover{border-bottom-color:var(--ink)}
+.contact svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.6}
+.contact .addr{color:var(--ink2);font-size:13.5px;line-height:1.6;margin-top:8px}
+
+main{padding:72px 0 120px;min-width:0}
+section{padding:0 0 88px}
+[hidden]{display:none!important}
+.sh{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:14px;margin-bottom:8px;border-bottom:1px solid var(--ink)}
+.sh h2{font-size:15px;font-weight:600;letter-spacing:.02em;text-transform:uppercase}
+.sh .ct{font-size:15px;color:var(--ink2);font-weight:500}
+
+.intro{font-size:24px;line-height:1.55;letter-spacing:-.025em;font-weight:500;color:var(--ink);padding-bottom:64px;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:88px}
+.stats div{padding:20px 0 18px 20px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.stats span{font-size:14px;color:var(--ink2)}
+
+.ri{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:20px}
+.ri article{background:var(--card);padding:26px 26px 28px}
+.ri article:last-child:nth-child(odd){grid-column:1/-1}
+.ri .n{font-size:16px;color:var(--ink2);font-weight:600}
+.ri h3{font-size:16.5px;font-weight:600;letter-spacing:-.02em;margin:14px 0 10px;line-height:1.35}
+.ri p{font-size:15px;color:var(--ink);line-height:1.75;text-align:justify;text-justify:inter-character}
+.ri p+p{margin-top:6px}
+
+.row{display:grid;grid-template-columns:148px minmax(0,1fr);gap:24px;padding:16px 10px;margin:0 -10px;transition:background .15s}
+.row:hover{background:var(--hover);border-radius:8px}
+.row .d{font-size:14px;color:var(--ink2);padding-top:1px;white-space:nowrap}
+.row .t{font-size:15px;color:var(--ink);font-weight:500;line-height:1.55}
+.row .s{font-size:14.5px;color:var(--ink2);margin-top:2px}
+.row a.t:hover{text-decoration:underline;text-underline-offset:3px}
+.list .row+.row{border-top:1px solid var(--line)}
+.list .row:hover+.row{border-top-color:transparent}
+
+.tabs{display:flex;gap:4px;margin:18px 0 10px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:14px;color:var(--ink2);background:transparent;border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer;transition:all .15s}
+.tabs button span{color:var(--mut);margin-left:5px}
+.tabs button:hover{border-color:var(--faint)}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button.on span{color:#9aa0a8}
+.pub{display:grid;grid-template-columns:148px minmax(0,1fr) auto;gap:24px;padding:18px 10px;margin:0 -10px;border-top:1px solid var(--line);align-items:start;transition:background .15s}
+.pub:first-child{border-top:0}
+.pub:hover{background:var(--hover);border-radius:8px}
+.pub:hover+.pub{border-top-color:transparent}
+.pub .d{font-size:14px;color:var(--ink2)}
+.pub .d em{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:2px}
+.pub .ti{font-size:15px;font-weight:500;line-height:1.5;color:var(--ink)}
+.pub .au{font-size:14.5px;color:var(--ink2);margin-top:4px;line-height:1.55}
+.pub .au b{color:var(--ink);font-weight:600}
+.pub .ve{font-size:14.5px;color:var(--ink2);margin-top:2px;font-style:italic}
+.abt{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--line);padding-bottom:2px}
+.abt:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.abt i{width:9px;height:9px;position:relative}
+.abt i::before,.abt i::after{content:"";position:absolute;left:0;right:0;top:4px;height:1.5px;background:currentColor;transition:transform .3s}
+.abt i::after{transform:rotate(90deg)}
+.pp.open .abt i::after{transform:rotate(0)}
+.abx{grid-column:2/4;display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.7,.1,1)}
+.pp.open .abx{grid-template-rows:1fr}
+.abx>div{overflow:hidden}
+.abx figure{margin:6px 0 18px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:0 18px 40px -28px rgba(17,19,22,.35)}
+.abx img{display:block;max-width:100%;max-height:560px;margin:0 auto}
+.abx p{font-size:14.5px;line-height:1.8;color:var(--ink);text-align:justify;padding-bottom:10px}
+.mx{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.mx span{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:5px;background:#eceef0;color:var(--ink2);letter-spacing:0}
+.mx span.top{background:var(--accent);color:#fff}
+.mx span.rev{background:#fff4e0;color:#9a5b00}
+.pub .go{font-size:13px;color:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:3px 9px;white-space:nowrap;background:var(--card);transition:all .15s}
+.pub .go:hover{color:var(--ink);border-color:var(--ink)}
+.more{margin-top:10px;font:inherit;font-size:14px;color:var(--ink2);background:none;border:0;cursor:pointer;padding:8px 0;border-bottom:1px solid var(--line)}
+.more:hover{color:var(--ink);border-bottom-color:var(--ink)}
+
+.tag{display:inline-block;font-size:12.5px;font-weight:500;padding:1px 8px;border-radius:5px;margin-right:8px;vertical-align:1px}
+.tag.on{background:#e6f4ec;color:#167a46}
+.tag.off{background:#eceef0;color:var(--ink2)}
+
+footer{padding-top:28px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mut);display:flex;justify-content:space-between}
+
+.rv{opacity:0;transform:translateY(10px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+.aw{border-top:1px solid var(--line)}
+.aw:first-child{border-top:0}
+.aw>button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:148px minmax(0,1fr) 20px;gap:24px;width:calc(100% + 20px);padding:16px 10px;margin:0 -10px;cursor:pointer;border-radius:8px;transition:background .15s}
+.aw>button:hover{background:var(--hover)}
+.aw>button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.aw .d{font-size:14px;color:var(--ink2)}
+.aw .t{font-size:15px;font-weight:500;line-height:1.55}
+.aw .pl{width:20px;height:20px;position:relative;align-self:center;color:var(--mut)}
+.aw .pl::before,.aw .pl::after{content:"";position:absolute;left:4px;right:4px;top:9.5px;height:1.5px;background:currentColor;transition:transform .3s}
+.aw .pl::after{transform:rotate(90deg)}
+.aw.open .pl::after{transform:rotate(0)}
+.aw .ph{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.1,1)}
+.aw.open .ph{grid-template-rows:1fr}
+.aw .ph>div{overflow:hidden}
+.aw .ph img{display:block;max-width:min(100%,520px);max-height:620px;margin:4px 0 22px 172px;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 18px 40px -24px rgba(17,19,22,.35)}
+
+@media (max-width:980px){
+  .aw>button{grid-template-columns:1fr 20px;gap:4px}
+  .aw .d{grid-column:1}
+  .aw .pl{grid-row:1/3;grid-column:2}
+  .aw .ph img{margin-left:0}
+  .shell{grid-template-columns:1fr;padding:0 20px}
+  aside{position:static;height:auto;padding:48px 0 8px}
+  .toc{display:none}
+  .contact{margin-top:28px}
+  main{padding-top:40px}
+  .intro{font-size:20px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(3){border-left:0;padding-left:0}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+  .ri{grid-template-columns:1fr}
+  .row,.pub{grid-template-columns:1fr;gap:4px}
+  .pub .go{justify-self:start;margin-top:6px}
+  .abx{grid-column:1}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+
+<aside>
+  <div class="id">
+    <div class="name"><span id="p-name"></span><span class="kname" id="p-kname"></span></div>
+    <p class="role" id="p-role"></p>
+    <span class="status"><i></i><span id="p-status"></span></span><br>
+    <div class="lang" id="lang"><button data-l="en">EN</button><button data-l="ko">KO</button></div>
+  </div>
+  <nav>
+    <ul class="toc" id="toc">
+      <li><a href="#research"><span data-i="research"></span></a></li>
+      <li><a href="#experience"><span data-i="experience"></span></a></li>
+      <li><a href="#publications"><span data-i="publications"></span> <span id="c-pub"></span></a></li>
+      <li><a href="#conferences"><span data-i="conferences"></span> <span id="c-conf"></span></a></li>
+      <li><a href="#projects"><span data-i="projects"></span> <span id="c-proj"></span></a></li>
+      <li><a href="#activities"><span data-i="activities"></span></a></li>
+      <li><a href="#awards"><span data-i="awards"></span> <span id="c-aw"></span></a></li>
+      <li><a href="#news"><span data-i="news"></span></a></li>
+    </ul>
+  </nav>
+  <div class="contact">
+    <a id="p-mail"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span></span></a>
+    <p class="addr" id="p-addr"></p>
+  </div>
+</aside>
+
+<main>
+  <p class="intro rv" id="p-intro"></p>
+
+  <div class="stats rv" id="stats"></div>
+
+  <section id="research">
+    <div class="sh"><h2 data-i="research"></h2><span class="ct" id="rict"></span></div>
+    <div class="ri rv" id="rilist"></div>
+  </section>
+
+  <section id="experience">
+    <div class="sh"><h2 data-i="experience"></h2><span class="ct" id="exct"></span></div>
+    <div class="list rv" id="exlist"></div>
+  </section>
+
+  <section id="publications">
+    <div class="sh"><h2 data-i="publications"></h2><span class="ct" id="pubct"></span></div>
+    <div class="tabs" id="pubtabs"></div>
+    <div id="publist" class="rv"></div>
+  </section>
+
+  <section id="conferences">
+    <div class="sh"><h2 data-i="conferences"></h2><span class="ct" id="confct"></span></div>
+    <div class="tabs" id="conftabs"></div>
+    <div id="conflist" class="rv"></div>
+    <button class="more" id="confmore"></button>
+  </section>
+
+  <section id="projects">
+    <div class="sh"><h2 data-i="projects"></h2><span class="ct" id="projct"></span></div>
+    <div class="list rv" id="projlist"></div>
+  </section>
+
+  <section id="activities">
+    <div class="sh"><h2 data-i="activities"></h2><span class="ct" id="actct"></span></div>
+    <div class="list rv" id="actlist"></div>
+  </section>
+
+  <section id="awards">
+    <div class="sh"><h2 data-i="awards"></h2><span class="ct" id="awct"></span></div>
+    <div class="rv" id="awlist"></div>
+  </section>
+
+  <section id="news">
+    <div class="sh"><h2 data-i="news"></h2><span class="ct" id="nwct"></span></div>
+    <div class="list rv" id="nwlist"></div>
+  </section>
+
+  <footer><span id="p-copy"></span><span id="p-upd"></span></footer>
+</main>
+</div>
+
+<!-- data.js는 GitHub Pages 캐시(10분)를 피하려고 매번 새로 받는다 -->
+<script>document.write('<script src="data.js?t='+Date.now()+'"><\/script>')</script>
+<script>
+const UI={research:['Research Interests','연구 분야'],experience:['Education & Experience','학력·경력'],publications:['Publications','논문'],conferences:['Conferences','학술대회 발표'],projects:['Projects','연구 과제'],activities:['Activities','활동'],awards:['Honors and Awards','수상·장학'],news:['News','소식'],
+ All:['All','전체'],International:['International','국제'],Domestic:['Domestic','국내'],Abstract:['Abstract','초록'],review:['Under review','심사 중'],
+ ongoing:['Ongoing','진행 중'],done:['Completed','완료'],sPub:['Publications','논문'],sConf:['Conference talks','학술대회 발표'],sProj:['Research projects','연구 과제'],sAw:['Honors and awards','수상·장학'],
+ less:['Show less ↑','접기 ↑'],updated:['Last updated','최종 수정']};
+let LANG=(()=>{try{return localStorage.getItem('lang')}catch(e){return null}})()||'en';
+const T=k=>UI[k][LANG==='ko'?1:0];
+const L=v=>v==null?'':typeof v==='string'?v:(v[LANG]??v.en??v.ko);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const $=id=>document.getElementById(id);
+const byDate=(a,b)=>(b.d||'9999').localeCompare(a.d||'9999');
+const nm=n=>LANG==='ko'||!NAMES[n]?n:NAMES[n];
+/* 영문 화면은 모두 영문 이름, 국문 화면은 국내 발표만 국문 이름 */
+function authors(list,kr){const show=n=>(LANG==='ko'&&kr)?n:(NAMES[n]||n);return list.map(n=>n===ME?'<b>'+esc(show(n))+'</b>':esc(show(n))).join(', ')}
+
+const confs=[...CONFS].sort(byDate),pubs=[...PUBS].sort(byDate),projs=PROJECTS;
+let pf='All',cf='All',open=false;const N=8;
+
+function tabs(el,opts,cur,cb){el.innerHTML=opts.filter(o=>o[0]==='All'||o[1]>0).map(o=>`<button class="${o[0]===cur?'on':''}" data-v="${o[0]}">${T(o[0])}<span>${o[1]}</span></button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));cb(b.dataset.v)}}
+
+function drawPubs(){const S=pubs.filter(p=>pf==='All'||p.k===pf);
+ $('publist').innerHTML=S.map(p=>{const rev=p.status==='review';
+  return `<div class="pub pp"><span class="d">${rev?T('review'):p.d}<em>${T(p.k)}</em></span><div><div class="ti">${esc(p.ti)}</div><div class="au">${authors(p.au,false)}</div><div class="ve">${esc(p.ve)}</div>`+
+  (rev?`<div class="mx"><span class="rev">${T('review')}</span></div>`:
+   `${p.m?`<div class="mx"><span>${p.m[0]}</span>${p.m[1]?`<span>IF ${p.m[1]}</span>`:''}${p.m[2]?`<span class="top">${p.m[2]}</span>`:''}</div>`:''}<button class="abt" aria-expanded="false">${T('Abstract')} <i></i></button>`)+
+  `</div>${p.doi?`<a class="go" href="https://doi.org/${p.doi}" target="_blank" rel="noopener">DOI ↗</a>`:'<span></span>'}`+
+  (rev?'':`<div class="abx"><div>${p.fig?`<figure><img loading="lazy" src="${p.fig}" alt="Framework of the paper"></figure>`:''}<p>${esc(p.ab)}</p></div></div>`)+`</div>`}).join('')}
+$('publist').addEventListener('click',e=>{const b=e.target.closest('.abt');if(!b)return;const it=b.closest('.pp');document.querySelectorAll('#publist .pp.open').forEach(x=>{if(x!==it){x.classList.remove('open');x.querySelector('.abt').setAttribute('aria-expanded','false')}});const o=it.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+
+function drawConfs(){const S0=confs.filter(c=>cf==='All'||c.k===cf);const S=open?S0:S0.slice(0,N);
+ $('conflist').innerHTML=S.map(c=>`<div class="pub"><span class="d">${c.d}<em>${T(c.k)}</em></span><div><div class="ti">${esc(L(c.ti))}</div><div class="au">${authors(c.au,c.k==='Domestic')}</div><div class="ve">${esc(L(c.ve))}</div></div><span></span></div>`).join('');
+ const m=$('confmore');m.style.display=S0.length>N?'':'none';m.textContent=open?T('less'):(LANG==='ko'?`${S0.length}건 모두 보기 ↓`:`Show all ${S0.length} ↓`)}
+$('confmore').onclick=()=>{open=!open;drawConfs();if(!open)$('conferences').scrollIntoView()};
+
+$('awlist').addEventListener('click',e=>{const b=e.target.closest('.aw>button');if(!b)return;const it=b.parentElement;document.querySelectorAll('#awlist .aw.open').forEach(x=>{if(x!==it){x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')}});const o=it.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+
+function render(){
+ document.documentElement.lang=LANG;
+ document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ document.querySelectorAll('[data-i]').forEach(el=>el.textContent=T(el.dataset.i));
+ $('p-name').textContent=PROFILE.name;$('p-kname').textContent=PROFILE.kname;
+ $('p-role').innerHTML=L(PROFILE.role);$('p-status').textContent=PROFILE.status;
+ $('p-mail').href='mailto:'+PROFILE.email;$('p-mail').querySelector('span').textContent=PROFILE.email;
+ $('p-addr').innerHTML=L(PROFILE.address);$('p-intro').innerHTML=L(PROFILE.intro);
+ $('p-copy').textContent='© 2026 '+PROFILE.name;$('p-upd').textContent=T('updated')+' '+PROFILE.updated;
+
+ $('c-pub').textContent=pubs.length;$('c-conf').textContent=confs.length;$('c-proj').textContent=projs.length;$('c-aw').textContent=AWARDS.length;
+ $('pubct').textContent=pad(pubs.length);$('confct').textContent=pad(confs.length);$('projct').textContent=pad(projs.length);$('awct').textContent=pad(AWARDS.length);
+ $('rict').textContent=pad(RESEARCH.length);$('exct').textContent=pad(EXPERIENCE.length);$('actct').textContent=pad(ACTIVITIES.length);$('nwct').textContent=pad(NEWS.length);
+
+ /* 숫자 요약은 0이 아닌 항목만 보여 주고, 모두 0이면 숨긴다 */
+ const st=[[pubs.length,T('sPub')],[confs.length,T('sConf')],[projs.length,T('sProj')],[AWARDS.length,T('sAw')]].filter(([n])=>n>0);
+ $('stats').hidden=!st.length;$('stats').style.gridTemplateColumns=`repeat(${Math.max(st.length,1)},1fr)`;
+ $('stats').innerHTML=st.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+ $('rilist').innerHTML=RESEARCH.map((r,i)=>`<article><span class="n">${pad(i+1)}</span><h3>${esc(r.t)}</h3>${r[LANG].map(p=>`<p>${esc(p)}</p>`).join('')}</article>`).join('');
+ $('exlist').innerHTML=EXPERIENCE.map(x=>`<div class="row"><span class="d">${x.d.replace('Present',LANG==='ko'?'현재':'Present')}</span><div><div class="t">${esc(L(x.t))}</div><div class="s">${esc(L(x.s))}</div></div></div>`).join('');
+
+ tabs($('pubtabs'),[['All',pubs.length],['International',pubs.filter(p=>p.k==='International').length],['Domestic',pubs.filter(p=>p.k==='Domestic').length]],pf,v=>{pf=v;drawPubs()});drawPubs();
+ tabs($('conftabs'),[['All',confs.length],['International',confs.filter(c=>c.k==='International').length],['Domestic',confs.filter(c=>c.k==='Domestic').length]],cf,v=>{cf=v;drawConfs()});drawConfs();
+ $('projlist').innerHTML=projs.map(p=>`<div class="row"><span class="d">${p.d}</span><div><div class="t"><span class="tag ${p.o?'on':'off'}">${p.o?T('ongoing'):T('done')}</span>${esc(L(p.t))}</div><div class="s">${esc(L(p.s))}</div></div></div>`).join('');
+ $('actlist').innerHTML=ACTIVITIES.map(a=>`<div class="row"><span class="d">${a.d}</span><div class="t">${esc(L(a.t))}</div></div>`).join('');
+ $('awlist').innerHTML=AWARDS.map(a=>`<div class="aw"><button aria-expanded="false"><span class="d">${a.d}</span><span class="t">${esc(L(a.t))}</span><span class="pl"></span></button><div class="ph"><div><img loading="lazy" src="images/awards/${a.img}" alt="${esc(L(a.t))}"></div></div></div>`).join('');
+ $('nwlist').innerHTML=NEWS.map(n=>`<div class="row"><span class="d">${n.d}</span><a class="t" href="${n.url}" target="_blank" rel="noopener">${esc(L(n.t))} ↗</a></div>`).join('');
+ /* 내용이 없는 섹션은 본문과 왼쪽 메뉴에서 숨긴다 */
+ const SEC={research:RESEARCH,experience:EXPERIENCE,publications:PUBS,conferences:CONFS,projects:PROJECTS,activities:ACTIVITIES,awards:AWARDS,news:NEWS};
+ for(const k in SEC){const has=SEC[k].length>0;$(k).hidden=!has;document.querySelector(`#toc a[href="#${k}"]`).parentElement.hidden=!has}
+}
+$('lang').onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.l===LANG)return;LANG=b.dataset.l;try{localStorage.setItem('lang',LANG)}catch(_){}render()};
+render();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('#toc li:not([hidden]) a')];
+function spy(){let cur=links[0];for(const a of links){const s=document.querySelector(a.getAttribute('href'));if(s.getBoundingClientRect().top<innerHeight*.35)cur=a}links.forEach(a=>a.classList.toggle('on',a===cur))}
+addEventListener('scroll',spy,{passive:true});spy();
+</script>
+</body>
+</html>
